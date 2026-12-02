@@ -174,8 +174,7 @@ labels. The labelers then met and settled the disagreements (see `CODEBOOK.md`).
 
 ## Intermediate data
 
-Steps 1 to 5 take most of the run time. Their outputs will be included in the archived replication
-package, so steps 6 to 9 can be rerun from them without SpecMine.
+Steps 1 to 5 take most of the run time and use SpecMine. Steps 6 to 9 can be rerun without SpecMine.
 
 | File in `~/msr2027-work/data` | Size | Made by | Content |
 |---|---|---|---|
