@@ -1,4 +1,4 @@
-# Inside the Spec: Replication Package
+# Inside the Spec
 
 Code, hand labels and results for the MSR 2027 Mining Challenge paper
 "Inside the Spec: What Spec-Driven Development Specs Contain and How Their Content Relates to Later Fixes".
