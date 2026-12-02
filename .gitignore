@@ -1,0 +1,11 @@
+# the SpecMine dataset (5 GB) - download it from Zenodo instead (see README.md)
+specmine-zenodo/
+# Python environments and caches
+.venv/
+__pycache__/
+*.pyc
+# large or regenerable working files
+*.duckdb
+*.duckdb.wal
+.DS_Store
+pipeline/sheets/
